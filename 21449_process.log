@@ -1,0 +1,9 @@
+[2026-03-11 06:16:28] [START] 开始阅读代码分析项目
+[2026-03-11 06:16:47] [INFO] 项目类型分析: monorepo项目，包含mcp-server、preview、core、cli等包
+[2026-03-11 06:16:47] [INFO] 主包名: mermaid-live-mcp
+[2026-03-11 06:16:47] [INFO] 使用MCP SDK: @modelcontextprotocol/sdk
+[2026-03-11 06:16:47] [INFO] 传输协议: stdio
+[2026-03-11 06:16:47] [INFO] 编程语言: TypeScript/Node.js
+[2026-03-11 06:16:51] [INFO] 语言类型保存: nodejs
+[2026-03-11 06:17:17] [INFO] 包名已保存: @iflow-mcp/iishyfishyy-mermaid-live-mcp
+[2026-03-11 06:20:24] [INFO] 本地测试成功，检测到4个工具: generate_mermaid, update_diagram, list_diagrams, export_diagram
